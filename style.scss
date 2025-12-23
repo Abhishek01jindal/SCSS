@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    width: 100%;
+    height: 100%;
+}
+main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    gap: 15 px;
+    section{
+        height: 100%;
+        flex-grow: 1;
+        background-size: cover;
+        background-position: center;
+        transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+        cursor: pointer;
+    }
+    section:hover{
+        flex-grow: 3;
+
+    }
+    section:nth-child(1){
+        background-image: url(./jal.jpg);    
+    }
+    section:nth-child(2){
+        background-image: url(./agni.jpg);    
+    }
+    section:nth-child(3){
+        background-image: url(./air.jpg);    
+    }
+    section:nth-child(4){
+        background-image: url(./earth.jpg);    
+    }
+    section:nth-child(5){
+        background-image: url(./Akash.jpg);    
+    }
+}
